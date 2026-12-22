@@ -1,7 +1,7 @@
 {
-    "versionCode":  42,
-    "versionName":  "0.22.3",
-    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.22.3/triggerpoint-0.22.3.apk",
-    "releaseNotes":  "Trigger points corrected: 51 points moved so they sit over their own muscle, plus updated points for the masseter, digastric, levator scapulae and scalenes.",
+    "versionCode":  43,
+    "versionName":  "0.23.0",
+    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.23.0/triggerpoint-0.23.0.apk",
+    "releaseNotes":  "Your saved sessions are now backed up every day, with Back up now and Restore in Settings. Leaving with an unsaved map asks first, and a saved session can be updated instead of saved twice.",
     "forceUpdate":  false
 }
