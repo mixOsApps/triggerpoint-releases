@@ -1,7 +1,7 @@
 {
-    "versionCode":  40,
-    "versionName":  "0.22.1",
-    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.22.1/triggerpoint-0.22.1.apk",
-    "releaseNotes":  "A cancelled update download now carries on where it stopped, even after the app was closed.",
+    "versionCode":  41,
+    "versionName":  "0.22.2",
+    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.22.2/triggerpoint-0.22.2.apk",
+    "releaseNotes":  "Library updates under the hood; no changes to how the app works.",
     "forceUpdate":  false
 }
