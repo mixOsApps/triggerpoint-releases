@@ -1,7 +1,7 @@
 {
-    "versionCode":  43,
-    "versionName":  "0.23.0",
-    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.23.0/triggerpoint-0.23.0.apk",
-    "releaseNotes":  "Your saved sessions are now backed up every day, with Back up now and Restore in Settings. Leaving with an unsaved map asks first, and a saved session can be updated instead of saved twice.",
+    "versionCode":  44,
+    "versionName":  "0.24.0",
+    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.24.0/triggerpoint-0.24.0.apk",
+    "releaseNotes":  "New: Home exercises. Pick stretches for a client and send them on WhatsApp as a PDF in English and Arabic; muscles you marked tender or treated are ticked for you. Six self-stretch directions corrected.",
     "forceUpdate":  false
 }
