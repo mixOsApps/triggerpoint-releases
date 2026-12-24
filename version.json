@@ -1,7 +1,7 @@
 {
-    "versionCode":  44,
-    "versionName":  "0.24.0",
-    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.24.0/triggerpoint-0.24.0.apk",
-    "releaseNotes":  "New: Home exercises. Pick stretches for a client and send them on WhatsApp as a PDF in English and Arabic; muscles you marked tender or treated are ticked for you. Six self-stretch directions corrected.",
+    "versionCode":  45,
+    "versionName":  "0.25.0",
+    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.25.0/triggerpoint-0.25.0.apk",
+    "releaseNotes":  "New: mark a whole painful area. Tap the brush, paint where it hurts, tap Done, and see the 3 best muscles to try first with their trigger points and pain zones. Tap inside the outline to rate the pain.",
     "forceUpdate":  false
 }
