@@ -1,7 +1,7 @@
 {
-    "versionCode":  46,
-    "versionName":  "0.25.1",
-    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.25.1/triggerpoint-0.25.1.apk",
-    "releaseNotes":  "Fixed: the posterior deltoid trigger point is back on the back of the shoulder. Tender and Treated marks now stay on their point when it moves.",
+    "versionCode":  47,
+    "versionName":  "0.26.0",
+    "apkUrl":  "https://github.com/mixOsApps/triggerpoint-releases/releases/download/v0.26.0/triggerpoint-0.26.0.apk",
+    "releaseNotes":  "New Pain check: is it the muscle, a nerve or a joint? It goes step by step and suggests what to consider next. Open it from Home, the body map, the Nerve check or a muscle card. Also fixed: taps on the client\u0027s right forearm and hand now work on the 3D body.",
     "forceUpdate":  false
 }
